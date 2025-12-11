@@ -1,0 +1,19 @@
+
+{
+  "name": "vix Digital Studio",
+  "short_name": "vix Studio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait",
+  "description": "Premium booking platform for freelance web development and ebook writing services.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3059/3059533.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
